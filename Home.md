@@ -3,7 +3,10 @@
 - [x] Decide between mono/polyrepo and a basic project layout🤺
 - [X] Implement basic Golang service and containerize 🐳
 - [x] [Select API Gateway](#api-gateway) 🐙
- 
+- [x] Setup and containerize UI (react)
+- [ ] Select messaging technology (thinking Kafka)
+- [ ] Service discovery (is this needed)
+- [ ] Sentiment Analysis thinking AWS Comprehend or resurrecting old python project
 
 ## API Gateway <a name="api-gateway"></a>
 Many choices out there but have gone with [KrakenD](https://www.krakend.io/)
